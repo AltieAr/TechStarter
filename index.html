@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>TechStarter Day 2026</title>
     <link rel="stylesheet" href="style.css">
-    <script src="./script.js" defer ></script>
+    <script src="./script.js" defer></script>
 
 </head>
 <body>
@@ -84,12 +84,30 @@
             </ul>
         </section>
 
-        <section>
+        <!-- <section>
             <button id="checkSeatBtn" type="button">
                 Cek Sisa Kursi
             </button>
+        </section> -->
+
+        
+        <section id="registration" class="registration-card" aria-labelledby="registrationTitle">
+            <h2 id="registrationTitle">
+                Cek ketersediaan kursi
+            </h2>
+
+            <form id="seatForm">
+                <label for="seatRequest"> Jumlah Kursi yang di butuhkan</label>
+                <input type="number" name="seatRequest" id="seatRequest" min="1" step="1" required>
+                <button type="submit">Cek Kursi</button>
+            </form>
+
+            <p id="seatMessage" class="status neutral" aria-live="polite">
+                Masukan jumlah kursi lalu tekan Cek kursi
+            </p>
         </section>
     </main>
+
 
     <footer id="kontak">
         <div class="container">

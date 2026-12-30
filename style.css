@@ -122,3 +122,26 @@ footer {
         width: min(100% - 24px, 1100px);
     }
 }
+
+/* Styling status Cek Ketersediaan Kursi (Modul 7) */
+.status {
+    padding: 0.75rem 1rem;
+    border-radius: 0.75rem;
+    border: 1px solid currentColor;
+    margin-top: 1rem;
+}
+
+.status.neutral {
+    opacity: 0.8;
+    color: #334155; /* abu-abu gelap netral */
+}
+
+.status.success {
+    font-weight: 700;
+    color: #067647; /* hijau sukses */
+}
+
+.status.error {
+    font-weight: 700;
+    color: #b42318; /* merah error */
+}
