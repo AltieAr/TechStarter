@@ -123,7 +123,6 @@ footer {
     }
 }
 
-/* Styling status Cek Ketersediaan Kursi (Modul 7) */
 .status {
     padding: 0.75rem 1rem;
     border-radius: 0.75rem;
@@ -133,15 +132,83 @@ footer {
 
 .status.neutral {
     opacity: 0.8;
-    color: #334155; /* abu-abu gelap netral */
+    color: #334155; 
 }
 
 .status.success {
     font-weight: 700;
-    color: #067647; /* hijau sukses */
+    color: #067647; 
 }
 
 .status.error {
     font-weight: 700;
-    color: #b42318; /* merah error */
+    color: #b42318; 
+}
+
+#registrationForm {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    max-width: 400px;
+}
+
+#registrationForm input,
+#registrationForm button {
+    padding: 0.6rem;
+    border-radius: 6px;
+    border: 1px solid #cbd5e1;
+    font-size: 1rem;
+}
+
+#registrationForm button {
+    background: #17365d;
+    color: white;
+    font-weight: 700;
+    cursor: pointer;
+    border: none;
+    margin-top: 0.5rem;
+}
+
+#registrationList {
+    list-style: none;
+    padding: 0;
+    margin-top: 1rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+#registrationList li {
+    background: white;
+    border: 1px solid #dbe2ea;
+    border-radius: 8px;
+    padding: 0.75rem 1rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.item-actions {
+    display: flex;
+    gap: 0.4rem;
+}
+
+.btn-edit,
+.btn-delete {
+    padding: 0.35rem 0.7rem;
+    border-radius: 6px;
+    border: none;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+.btn-edit {
+    background: #e2e8f0;
+    color: #1e293b;
+}
+
+.btn-delete {
+    background: #fee2e2;
+    color: #b42318;
 }
